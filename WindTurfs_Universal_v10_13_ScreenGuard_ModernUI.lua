@@ -108,7 +108,7 @@ _WT.SOURCE_REVISION = "Universal_v10_12_TrollNoclipRedesign"
 
 local CONFIG = {
     ScriptName = "WindTurf's Universal Script",
-    Version = "v10.12 Troll Noclip Redesign",
+    Version = "v10.13 Screen Guard + Modern UI",
 
     -- Landscape Android layout for 1604x720-class screens:
     -- long sides run left-to-right (like =), short sides run top-to-bottom (like | |).
@@ -988,7 +988,7 @@ _WT.SidebarPadding.Parent = Sidebar
 _WT.SidebarBrand = Instance.new("TextLabel")
 _WT.SidebarBrand.Size = UDim2.new(1, -8, 0, 17)
 _WT.SidebarBrand.BackgroundTransparency = 1
-_WT.SidebarBrand.Text = "W  /  v10.2"
+_WT.SidebarBrand.Text = "W  /  v10.13"
 _WT.SidebarBrand.TextColor3 = Color3.fromRGB(255, 55, 78)
 _WT.SidebarBrand.Font = Enum.Font.GothamBlack
 _WT.SidebarBrand.TextSize = 8
