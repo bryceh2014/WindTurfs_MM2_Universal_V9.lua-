@@ -4361,9 +4361,11 @@ local function keepOnScreen(object)
     -- If a saved/custom menu size is larger than the phone viewport, scale
     -- the window down proportionally instead of leaving it permanently clipped.
     if object == Main then
+        local baseWidth = object.Size.X.Offset > 0 and object.Size.X.Offset or size.X
+        local baseHeight = object.Size.Y.Offset > 0 and object.Size.Y.Offset or size.Y
         local fitScale = math.min(1,
-            math.max(0.55, (viewport.X - margin * 2) / math.max(size.X, 1)),
-            math.max(0.55, (viewport.Y - margin * 2) / math.max(size.Y, 1)))
+            math.max(0.35, (viewport.X - margin * 2) / math.max(baseWidth, 1)),
+            math.max(0.35, (viewport.Y - margin * 2) / math.max(baseHeight, 1)))
         local scaler = Main:FindFirstChild("ViewportFitScale")
         if not scaler then
             scaler = Instance.new("UIScale")
