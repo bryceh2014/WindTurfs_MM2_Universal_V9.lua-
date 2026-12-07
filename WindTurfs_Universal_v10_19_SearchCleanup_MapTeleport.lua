@@ -4386,7 +4386,7 @@ do
   for _,tab in ipairs(TabInfo) do
    local page=Pages[tab[1]]
    if page then for _,control in ipairs(page:GetDescendants()) do
-    if control:IsA("TextButton") then
+    if control:IsA("TextButton") or control:IsA("Frame") then
      local labels={}; for _,c in ipairs(control:GetChildren()) do if c:IsA("TextLabel") and c.Text~="" then table.insert(labels,c.Text) end end
      local name=labels[1] or control.Text or control.Name; local desc=labels[2] or ""
      if string.find(string.lower(tostring(name).." "..tostring(desc)),term,1,true) then table.insert(hits,{tab=tab[1],name=tostring(name)}) end
